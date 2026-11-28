@@ -1,6 +1,6 @@
 :root{
-    --fond: #ffffff;
-    --texte: #1a1a1a;
+    --fond: #1a1a1a;
+    --texte: #ffffff;
     --accent: #0b5cad;
 }
 
@@ -87,4 +87,11 @@ article h3{
     background: var(--fond);
     border: 2px solid var(--accent);
     z-index: 10;
+}
+
+.liens {
+  margin-top: auto;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
 }

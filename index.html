@@ -93,10 +93,23 @@
 
             <article>
                 <h3>Quiz interactif</h3>
-                <p>Un quiz de trois questions, utilisable au clavier, avec score et message de fin. Les questions sont lues dans un fichier JSON : pour en ajouter, il suffit de modifier ce fichier.</p>
+                <p>Un quiz de trois questions, utilisable au clavier, avec score et message de fin. Les questions et la correction viennent de ma propre API : la bonne réponse n'est révélée qu'après avoir répondu. Le premier chargement peut prendre environ une minute (hébergement gratuit).</p>
                 <p class="techno">Technologies : HTML, CSS, JavaScript, JSON, GitHub Pages</p>
-                <p class="techno">Appris : manipuler le DOM, charger des données avec fetch, gérer le focus au clavier, lire les erreurs dans la console.</p>
-                <a href="https://github.com/Zorojuro6/quiz" aria-label="Voir le code du quiz sur GitHub">Voir le code sur GitHub</a>
+                <p class="techno">Appris : manipuler le DOM, charger des données avec fetch et async/await, gérer le focus au clavier, lire les erreurs dans la console, travailler avec des branches.</p>
+                 <div class="liens">
+                    <a href="https://zorojuro6.github.io/quiz/" aria-label="Jouer au quiz">Jouer au quiz</a>
+                    <a href="https://github.com/Zorojuro6/quiz" aria-label="Voir le code du quiz sur GitHub">Voir le code sur GitHub</a>
+                </div>
+            </article>
+
+            <article>
+                 <h3>API du quiz</h3>
+                 <p>Une API en Python qui fournit les questions du quiz et corrige chaque réponse côté serveur. Elle valide les requêtes, renvoie les bons codes HTTP et ne divulgue jamais les bonnes réponses à l'avance.</p>
+                 <p class="techno">Technologies : Python, Flask, pytest, gunicorn, Render</p>
+                 <p>Appris : créer des routes GET et POST, valider les données reçues, régler le CORS, tester une API avec pytest, isoler un projet avec venv, déployer sur un hébergeur.</p>
+                 <div class="liens">
+                    <a href="https://github.com/Zorojuro6/quiz-api" aria-label="Voir le code de l'API du quiz sur GitHub">Voir le code sur GitHub</a>
+                 </div>
             </article>
             </div>
         </section>
