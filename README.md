@@ -3,7 +3,7 @@
 Mon portfolio personnel : une page web statique qui présente mes projets de programmation.
 
 ## Contenu
-- Présentation et liens vers six projets publiés sur GitHub.
+- Présentation et liens vers des projets publiés sur GitHub.
 - Une page unique en HTML et CSS, sans bibliothèque externe.
 
 ## Choix techniques
