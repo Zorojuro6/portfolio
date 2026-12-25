@@ -1,3 +1,5 @@
+Français | [English](README.md)
+
 # Portfolio
 
 Mon portfolio personnel : une page web statique qui présente mes projets de programmation.
