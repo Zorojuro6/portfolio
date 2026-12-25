@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>F. RIJKAARD Joseph | Portfolio</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="alternate" hreflang="fr" href="https://zorojuro6.github.io/portfolio/">
+    <link rel="alternate" hreflang="en" href="https://zorojuro6.github.io/portfolio/en/">
+</head>
+<body>
+    <a class="lien-evitement" href="#contenu">Skip to content</a>
+
+    <header>
+        <h1>F. RIJKAARD Joseph</h1>
+        <p>Second-year Computer Science student. I learn by building small projects, testing them, and publishing them on GitHub.</p>
+        
+        <p><a href="../index.html" hreflang="fr" lang="fr">Français</a></p>
+        <nav aria-label="Main navigation">
+            <a href="#projets">Projects</a>
+            <a href="#apropos">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    
+     <main id="contenu">
+        <section id="projets">
+            <h2>Projects</h2>
+            <div class="grille">
+            <article>
+                <h3>Password Generator</h3>
+                <p>
+                    A command-line tool that generates random passwords, with options to choose the length or exclude symbols. I used
+                    the <code>secrets</code> module instead of <code>random</code> because it is designed for security. I also wrote 
+                    automated tests using pytest. 
+                </p>
+                <p class="techno">Technologies: Python, argparse, pytest.</p>
+                <p>What I learned: The difference between secrets and random (secure randomness), command-line arguments, and input validation.</p>
+                <a href="https://github.com/Zorojuro6/generateur-mdp" aria-label="View code on GitHub: password generator">View code on GitHub</a>
+            </article>
+            
+            <article>
+                <h3>Grade Analyzer</h3>
+                <p>
+                    A program that reads a CSV file, calculates averages by student or subject, and reports invalid rows instead of silently ignoring them.
+                </p>
+                <p class="techno">Technologies: Python, pytest.</p>
+                <p>What I learned: Reading CSV files, grouping data, and handling invalid rows.</p>
+                <a href="https://github.com/Zorojuro6/analyseur-notes" aria-label="View code on GitHub: grade analyzer">View code on GitHub</a>
+            </article>
+            
+            <article>
+                <h3>Guess the Number</h3>
+                <p>
+                    A game that uses binary search to find any number between 1 and 100 in a maximum of 7 attempts, verified by a test.
+                </p>
+                <p class="techno">Technologies: Python, pytest.</p>
+                <p>What I learned: Binary search and proving worst-case behavior through testing.</p>
+                <a href="https://github.com/Zorojuro6/devine-nombre" aria-label="View code on GitHub: guess the number">View code on GitHub</a>
+            </article>
+           
+            <article>
+                <h3>File Organizer</h3>
+                <p>
+                   A program that organizes a folder by file type. It performs a simulation first and never overwrites an existing file. 
+                </p>
+                <p class="techno">Technologies: Python, pytest, <code>pathlib</code>.</p>
+                <p>What I learned: Using pathlib, previewing actions before execution, and handling irreversible operations.</p>
+                <a href="https://github.com/Zorojuro6/organisateur" aria-label="View code on GitHub: file organizer">View code on GitHub</a>
+            </article>
+            
+            <article>
+                <h3>Expense Manager</h3>
+                <p>
+                   A program that allows users to add, list, summarize, and delete expenses, with JSON storage that refuses to overwrite a corrupted file. 
+                </p>
+                <p class="techno">Technologies: Python, pytest.</p>
+                <p>What I learned: JSON storage, error handling, and preventing corrupted files from being overwritten.</p>
+                <a href="https://github.com/Zorojuro6/depenses" aria-label="View code on GitHub: expense manager">View code on GitHub</a>
+            </article>
+            
+            <article>
+                <h3>Data Structures</h3>
+                <p>
+                   A program implementing a stack, a queue, and a linked list from scratch, along with a benchmark demonstrating why a list is inefficient for implementing a queue. 
+                </p>
+                <p class="techno">Technologies: Python, pytest.</p>
+                <p>What I learned: Classes and time complexity (why <code>pop(0)</code> is slow).</p>
+                <a href="https://github.com/Zorojuro6/structures" aria-label="View code on GitHub: data structures">View code on GitHub</a>
+            </article>
+
+            <article>
+                <h3>Interactive Quiz</h3>
+                <p>A three-question quiz that supports keyboard navigation, tracks the score, and displays a final message. The questions and answer validation come from my own API. The correct answer is only revealed after the user submits a response. The first load may take about a minute due to free hosting. The app interface is in French.</p>
+                <p class="techno">Technologies: HTML, CSS, JavaScript, fetch, GitHub Pages.</p>
+                <p>What I learned: DOM manipulation, fetching data with fetch and async/await, keyboard focus management, reading console errors, and working with Git branches.</p>
+                 <div class="liens">
+                    <a href="https://zorojuro6.github.io/quiz/" aria-label="Play the quiz">Play the quiz</a>
+                    <a href="https://github.com/Zorojuro6/quiz" aria-label="View quiz code on GitHub">View code on GitHub</a>
+                </div>
+            </article>
+
+            <article>
+                 <h3>Quiz API</h3>
+                 <p>A Python API that provides quiz questions and validates each answer on the server side. It validates incoming requests, returns appropriate HTTP status codes, and never reveals the correct answers in advance.</p>
+                 <p class="techno">Technologies: Python, Flask, pytest, gunicorn, Render.</p>
+                 <p>What I learned: Creating GET and POST routes, validating incoming data, configuring CORS, testing APIs with pytest, isolating projects using virtual environments (venv), and deploying applications to a hosting platform.</p>
+                 <div class="liens">
+                    <a href="https://github.com/Zorojuro6/quiz-api" aria-label="View the quiz API code on GitHub">View code on GitHub</a>
+                 </div>
+            </article>
+
+            <article>
+                <h3>Study Planner</h3>
+                <p>An application for organizing study tasks with deadlines. It sorts tasks by date, highlights overdue tasks, and saves data in the browser so they remain available when the application is reopened. The app interface is in French.</p>
+                <p class="techno">Technologies: HTML, CSS, JavaScript, localStorage, GitHub Pages.</p>
+                <p>What I learned: Handling forms, working with dates, saving and retrieving data using localStorage, and validating untrusted data.</p>
+                <div class="liens">
+                    <a href="https://zorojuro6.github.io/planificateur/" aria-label="Use the study planner">Use the study planner</a>
+                    <a href="https://github.com/Zorojuro6/planificateur" aria-label="View the study planner code on GitHub">View code on GitHub</a>
+                </div>
+            </article>
+
+            <article>
+                <h3>Kanban Board</h3>
+                <p>A three-column board for managing tasks. It supports adding, editing, and deleting cards, moving them using buttons or drag and drop, and saving data in the browser. It is also keyboard-accessible. The app interface is in French.</p>
+                <p class="techno">Technologies: HTML, CSS, JavaScript, localStorage, GitHub Pages.</p>
+                <p>What I learned: Managing elements by ID, implementing drag and drop, validating stored data, building keyboard-accessible interfaces, and debugging with the browser console.</p>
+                <div class="liens">
+                    <a href="https://zorojuro6.github.io/kanban/" aria-label="Use the kanban board">Use the Kanban board</a>
+                    <a href="https://github.com/Zorojuro6/kanban" aria-label="View the kanban board code on GitHub">View code on GitHub</a>
+                </div>
+            </article>
+
+            <article>
+                <h3>Weather App</h3>
+                <p>An application that displays current weather conditions and a five-day forecast for a city using the Open-Meteo public API. It remembers the last searched location. The app interface is in French.</p>
+                <p class="techno">Technologies: HTML, CSS, JavaScript, fetch, API Open-Meteo, localStorage, GitHub Pages.</p>
+                <p>What I learned: Using a public API through its documentation, chaining dependent API requests, handling network errors and outdated responses, and validating stored data.</p>
+                <div class="liens">
+                    <a href="https://zorojuro6.github.io/meteo/" aria-label="Use the weather app">Use the weather app</a>
+                    <a href="https://github.com/Zorojuro6/meteo" aria-label="View the weather app code on GitHub">View code on GitHub</a>
+                </div>
+            </article>
+
+            <article>
+                <h3>Password Breach Checker</h3>
+                <p>An application that checks whether a password has appeared in known data breaches without ever sending the password itself. Only the first five characters of its SHA-1 hash are sent from the browser (k-anonymity). It also displays password strength criteria. The app interface is in French.</p>
+                <p class="techno">Technologies: HTML, CSS, JavaScript, Web Crypto (SHA-1), API Pwned Passwords, GitHub Pages.</p>
+                <p>What I learned: Hashing data in the browser, k-anonymity, reading API responses as text, privacy-by-design principles, and debugging with the browser console.</p>
+                <div class="liens">
+                    <a href="https://zorojuro6.github.io/verificateur-mdp/" aria-label="Use the password breach checker">Use the app</a>
+                    <a href="https://github.com/Zorojuro6/verificateur-mdp" aria-label="View the password breach checker code on GitHub">View code on GitHub</a>
+                </div>
+            </article>
+
+            <article>
+                <h3>Price-Drop Alert Scraper</h3>
+                <p>A Python program that scrapes all 50 pages of a practice bookstore website, stores prices in a CSV file, and reports price drops and books below a specified threshold each time it runs. It is tested without network access.</p>
+                <p class="techno">Technologies: Python, requests, BeautifulSoup, CSV, argparse, pytest.</p>
+                <p>What I learned: Downloading and parsing web pages, responsible web scraping (delays, timeouts, and identification), safely writing files, and testing code without network access using mock HTML.</p>
+                <div class="liens">
+                    <a href="https://github.com/Zorojuro6/scraper-prix" aria-label="View the price-drop alert scraper code">View code on GitHub</a>
+                </div>
+            </article>
+ 
+            </div>
+        </section>
+
+        <section id="apropos">
+            <h2>About Me</h2>
+            <p>
+               I started programming seriously a few months ago. I have learned Git, Python, and automated testing by building a series of small projects, each one more challenging than the last. I am interested in writing code that I can properly test and understand, as well as understanding why one tool is more suitable than another.
+               I am looking for an internship where I can where I can work on real projects and learn from experienced developers.
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p><a href="https://github.com/Zorojuro6">My GitHub profile</a></p>
+            <p><a href="mailto:rijkaardjosephsaintmartial@gmail.com">Email me</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 All rights reserved.</p>
+    </footer>
+</body>
+</html>
